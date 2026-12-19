@@ -7,3 +7,8 @@ def kilometres_to_miles(kilometres: float) -> float:
 
 def celsius_to_fahrenheit(degrees: float) -> float:
     return round(degrees * 9 / 5 + 32, 3)
+
+
+def pounds_to_kilograms(pounds: float) -> float:
+    return round(pounds * 0.45359237, 3)
+
